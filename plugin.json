@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pubmed-ncbi",
+  "version": "0.1.0",
+  "description": "Search PubMed via the public NCBI E-utilities API and fetch exact abstracts, authors, journals, publication dates, DOIs, and MeSH terms for peer-reviewed anatomy, spine, and biomechanics fact-checks.",
+  "author": {
+    "name": "Ryan Klopfer"
+  },
+  "keywords": [
+    "pubmed",
+    "ncbi",
+    "e-utilities",
+    "literature",
+    "citations",
+    "doi",
+    "anatomy",
+    "biomechanics"
+  ],
+  "extensions": {
+    "com.cursor": {
+      "variables": {
+        "type": "object",
+        "properties": {
+          "NCBI_API_KEY": {
+            "type": "string",
+            "title": "NCBI API key (optional)",
+            "description": "Optional NCBI API key. Raises the E-utilities rate limit from 3 to 10 requests per second. The plugin works without it."
+          }
+        }
+      }
+    }
+  }
+}

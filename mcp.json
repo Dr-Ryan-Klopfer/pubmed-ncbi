@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "pubmed-ncbi": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "server.mjs"
+      ],
+      "cwd": "./",
+      "env": {
+        "NCBI_API_KEY": "${NCBI_API_KEY}"
+      }
+    }
+  }
+}

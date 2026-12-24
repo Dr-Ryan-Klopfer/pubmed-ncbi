@@ -1,0 +1,29 @@
+{
+  "name": "pubmed-ncbi",
+  "displayName": "PubMed / NCBI",
+  "description": "Search PubMed via the public NCBI E-utilities API and fetch exact abstracts, authors, journals, publication dates, DOIs, and MeSH terms for peer-reviewed anatomy, spine, and biomechanics fact-checks.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ryan Klopfer"
+  },
+  "keywords": [
+    "pubmed",
+    "ncbi",
+    "e-utilities",
+    "literature",
+    "citations",
+    "doi",
+    "anatomy",
+    "biomechanics"
+  ],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "NCBI_API_KEY": {
+        "type": "string",
+        "title": "NCBI API key (optional)",
+        "description": "Optional NCBI API key. Raises the E-utilities rate limit from 3 to 10 requests per second. The plugin works without it."
+      }
+    }
+  }
+}
